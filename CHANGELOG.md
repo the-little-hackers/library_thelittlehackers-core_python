@@ -5,6 +5,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.6.0] - 2026-12-06
+
+### Added
+
+- `ErrorCodeException` has the property `detail`, which exposes the
+  public attributes of the exception, its `message` and its
+  `error_code` in a dictionary, to build an API error response.
+
+### Changed
+
+- **Breaking:** Rename the base error class `TheLittleHackersBaseError`
+  as `ErrorCodeException`.  The former name is removed.
+
 ## [1.5.0] - 2026-11-23
 
 ### Added
